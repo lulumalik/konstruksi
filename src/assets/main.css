@@ -1,0 +1,16 @@
+@import "tailwindcss" source(none);
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Scan hanya file sumber proyek (purge otomatis saat build) */
+@source "../**/*.{vue,js}";
+@source not "../**/__tests__/**";
+@source not "../**/*.spec.js";
+@source not "../**/*.test.js";
+@source "../../index.html";
+
+body {
+    @apply bg-[#050510] text-white antialiased;
+}
