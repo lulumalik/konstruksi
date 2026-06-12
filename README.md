@@ -1,14 +1,18 @@
 # konstruksi-document
 
-Design template from:
+##Design template from:
 https://dribbble.com/shots/17586410-Proty-id-Login-Website
 
-Preview Website:
+## Preview Website:
 ![Preview](./docs/dashboard.png)
 ![Preview](./docs/login.png)
 
-Website Preview:
+## Website Preview:
 https://konstruksi.surge.sh
+
+## Login Account
+Username: admin
+Password: password123
 
 ## Project Setup
 
