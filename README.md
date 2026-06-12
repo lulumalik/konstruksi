@@ -10,6 +10,9 @@ https://dribbble.com/shots/17586410-Proty-id-Login-Website
 ## Website Preview:
 https://konstruksi.surge.sh
 
+## Lighthouse Preview:
+![Preview](./docs/website_performance.png)
+
 ## Login Account
 Username: admin
 Password: password123
